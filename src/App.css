@@ -1,0 +1,36 @@
+/* App-specific styles */
+.App {
+  min-height: 100vh;
+  background-color: #000000;
+  color: #ffffff;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #000000;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #b9ff31;
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #a3e026;
+}
+
+/* Selection color */
+::selection {
+  background-color: #b9ff31;
+  color: #000000;
+}
+
+::-moz-selection {
+  background-color: #b9ff31;
+  color: #000000;
+}
+

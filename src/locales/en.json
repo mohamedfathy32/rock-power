@@ -1,0 +1,80 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About Us",
+    "services": "Services",
+    "partners": "Partners",
+    "contact": "Contact Us",
+    "ourWork": "Our Work",
+    "consultUs": "Consult Us"
+  },
+  "home": {
+    "hero": {
+      "boldIdeas": "BOLD IDEAS",
+      "massiveImpact": "MASSIVE IMPACT",
+      "mission": "Empowering brands through integrated marketing solutions, creative design, and cutting-edge technology to achieve digital success"
+    },
+    "whyRockPower": {
+      "title": "WHY ROCK POWER?",
+      "benefits": {
+        "specialized": "SPECIALIZED AND HIGH-QUALITY COMMUNICATION SOLUTIONS",
+        "creative": "CREATIVE AND DEDICATED TEAM",
+        "afterSales": "AFTER-SALES SERVICES",
+        "support": "FREE TRAINING AND FAST TECHNICAL SUPPORT"
+      }
+    },
+    "whoWeAre": {
+      "title": "WHO WE ARE?",
+      "description": "Rock Power is a leading company in digital transformation and digital marketing, offering innovative and integrated solutions to enhance brand visibility and audience engagement. We work as partners with our clients to understand their needs and deliver customized digital strategies that combine creativity, technology, and data to achieve measurable results.",
+      "stats": {
+        "experience": "YEARS OF EXPERIENCE",
+        "clients": "CLIENTS SERVED SUCCESSFULLY",
+        "countries": "COUNTRIES WE HAVE WORKED IN"
+      }
+    },
+    "ourServices": {
+      "title": "OUR SERVICES",
+      "services": {
+        "marketing": "MARKETING (SEM & SEO)",
+        "ecommerce": "E-COMMERCE SOLUTIONS",
+        "app": "APP DEVELOPMENT",
+        "strategy": "DIGITAL MARKETING STRATEGY",
+        "web": "WEB DEVELOPMENT",
+        "design": "UX/UI DESIGN"
+      }
+    },
+    "cta": {
+      "question": "WE ARE HERE TO ANSWER YOUR QUESTIONS 24! DO YOU NEED IT SOLUTIONS SERVICES?",
+      "phone": "+123456789"
+    },
+    "footer": {
+      "tagline": "BOLD IDEAS. MASSIVE IMPACT."
+    }
+  },
+  "about": {
+    "title": "About Us",
+    "description": "Rock Power is a leading company in digital transformation and digital marketing, offering innovative and integrated solutions to enhance brand visibility and audience engagement",
+    "approach": "We work as partners with our clients to understand their needs and deliver customized digital strategies that combine creativity, technology, and data to achieve measurable results",
+    "commitment": "At Rock Power, we are committed to the highest levels of quality and professionalism to ensure sustainable success for our clients",
+    "vision": {
+      "title": "OUR VISION",
+      "description": "We create a strong digital presence that places our clients at the heart of the competition, enabling them to excel and dominate the digital market. Our vision focuses on empowering our partners to reach the top, achieve sustainable success, and leave an unforgettable mark through continuous innovation, smart strategies, and cutting-edge technologies."
+    },
+    "mission": {
+      "title": "OUR MISSION",
+      "description": "Rock Power empowers businesses to reach their full digital potential through innovative solutions, professional designs, and bold marketing that leaves a strong impact. We combine precise strategies with advanced technologies to enhance our clients' digital presence, enabling them to excel and compete in a rapidly changing world. Through our expertise and continuous innovation, we turn ideas into tangible results and ensure sustainable digital success."
+    }
+  },
+  "services": {
+    "title": "OUR SERVICES"
+  },
+  "partners": {
+    "title": "Partners",
+    "content": "Partners content"
+  },
+  "contact": {
+    "title": "Contact Us",
+    "content": "Contact us content"
+  }
+}
+
