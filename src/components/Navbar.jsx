@@ -75,7 +75,7 @@ function Navbar() {
             className="md:hidden text-white hover:text-[#b9ff31]"
           >
             <svg
-              className="w-6 h-6"
+              className="w-10 h-10"
               fill="none"
               strokeLinecap="round"
               strokeLinejoin="round"

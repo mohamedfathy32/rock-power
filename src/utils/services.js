@@ -10,8 +10,8 @@ export const services = [
       en: 'Web Solutions and E-Commerce'
     },
     description: {
-      ar: 'نقدم حلولاً شاملة لتطوير المواقع الإلكترونية والتجارة الإلكترونية لتساعدك على بناء حضورك الرقمي وزيادة مبيعاتك',
-      en: 'We provide comprehensive web development and e-commerce solutions to help you build your digital presence and increase your sales'
+      ar: 'نقدم حلولاً مبتكرة وشاملة لتصميم وتطوير المواقع والمتاجر الإلكترونية، مع تركيز على تجربة مستخدم ممتازة، أدوات إدارة محتوى قوية، ودمج أنظمة دفع آمنة لتعزيز التفاعل والمبيعات وتحقيق نمو رقمي مستدام.',
+      en: 'We provide innovative and comprehensive solutions for designing and developing websites and online stores, focusing on an excellent user experience, powerful content management tools, and secure payment integrations to enhance engagement, sales, and achieve sustainable digital growth.'
     }
   },
   {
@@ -23,8 +23,8 @@ export const services = [
       en: 'Graphic Design'
     },
     description: {
-      ar: 'نقدم خدمات التصميم الجرافيكي الاحترافية لإنشاء هوية بصرية قوية ومميزة لعلامتك التجارية',
-      en: 'We offer professional graphic design services to create a strong and distinctive visual identity for your brand'
+      ar: 'نحن نقدم حلولاً مبتكرة وشاملة للتصميم الجرافيكي. بدءًا من إنشاء الهوية البصرية وصولاً إلى تطوير المواد الترويجية، نركز على تقديم إبداع استثنائي، وأدوات تصميم احترافية، ومرئيات مؤثرة لتعزيز حضور العلامة التجارية، والتفاعل، وتحقيق تأثير تصميمي لا ينسى.',
+      en: 'We provide innovative and comprehensive solutions for graphic design. From creating visual identities to developing promotional materials, we focus on delivering exceptional creativity, professional design tools, and impactful visuals to enhance brand presence, engagement, and achieve memorable design impact.'
     }
   },
   {
@@ -36,8 +36,8 @@ export const services = [
       en: 'Search Engine Optimization (SEO)'
     },
     description: {
-      ar: 'نحسن ظهور موقعك في محركات البحث لزيادة الزيارات والتحويلات وتحقيق نتائج قابلة للقياس',
-      en: 'We optimize your website\'s visibility in search engines to increase traffic, conversions, and achieve measurable results'
+      ar: 'نقدم خدمات تحسين محركات البحث (SEO) الشاملة لزيادة ظهور موقعك في نتائج البحث على جوجل وجذب زيارات عضوية مستهدفة، مع تحسين تجربة المستخدم، تعزيز سرعة الموقع، وبناء روابط قوية لرفع ترتيبك وزيادة المبيعات وتحقيق نمو رقمي مستدام لعلامتك التجارية.',
+      en: 'We provide comprehensive Search Engine Optimization (SEO) services to boost your website\'s visibility on Google, attract targeted organic traffic, improve user experience, enhance site speed, and build strong backlinks to increase your ranking, drive sales, and achieve sustainable digital growth for your brand.'
     }
   },
   {
@@ -49,8 +49,8 @@ export const services = [
       en: 'Digital Marketing'
     },
     description: {
-      ar: 'استراتيجيات تسويق رقمي متكاملة لزيادة وعي علامتك التجارية وتحقيق أهدافك التسويقية',
-      en: 'Integrated digital marketing strategies to increase your brand awareness and achieve your marketing goals'
+      ar: 'في Rock Power نقدم حلول تسويق إلكتروني متكاملة لزيادة ظهور علامتك التجارية وتعزيز التفاعل مع الجمهور المستهدف عبر استراتيجيات مبتكرة تشمل تحسين محركات البحث (SEO)، التسويق عبر البريد الإلكتروني، الإعلانات المدفوعة ووسائل التواصل الاجتماعي، نساعدك على زيادة المبيعات وتحقيق أعلى عائد على الاستثمار (ROI) من قنوات التسويق الرقمي.',
+      en: 'At Rock Power, we provide comprehensive digital marketing solutions to boost your brand\'s visibility and engage your target audience. Through innovative strategies including Search Engine Optimization (SEO), email marketing, paid advertising, and social media, we help you increase sales and achieve the highest return on investment (ROI) across digital marketing channels.'
     }
   },
   {
@@ -62,8 +62,8 @@ export const services = [
       en: 'Social Media Management'
     },
     description: {
-      ar: 'إدارة احترافية لوسائل التواصل الاجتماعي لتعزيز وجودك الرقمي وبناء مجتمع حول علامتك التجارية',
-      en: 'Professional social media management to enhance your digital presence and build a community around your brand'
+      ar: 'نقدم إدارة شاملة لوسائل التواصل الاجتماعي لزيادة تفاعل جمهورك وبناء حضور قوي للعلامة التجارية. من تخطيط المحتوى، النشر المنتظم، التفاعل مع المتابعين، إلى تحليل الأداء وقياس النتائج نساعدك على تعزيز الوعي بعلامتك التجارية وزيادة المبيعات.',
+      en: 'We provide comprehensive social media management to boost audience engagement and build a strong brand presence. From content planning, regular posting, and audience interaction to performance analysis and results measurement, we help enhance brand awareness and increase sales.'
     }
   },
   {
@@ -75,8 +75,8 @@ export const services = [
       en: 'Photography & Video Production'
     },
     description: {
-      ar: 'خدمات تصوير وإنتاج احترافية للصور والفيديو لإبراز قصتك بشكل جذاب ومؤثر',
-      en: 'Professional photography and video production services to showcase your story in an attractive and impactful way'
+      ar: 'نقدم خدمات احترافية للتصوير والإنتاج المرئي للصور والفيديو، بدءًا من التصوير الإبداعي، تحرير الفيديو، المؤثرات البصرية، وصولاً إلى الإنتاج النهائي بجودة عالية. نساعد علامتك التجارية على عرض منتجاتها وخدماتها بشكل جذاب، وتعزيز تفاعل الجمهور وزيادة التأثير الرقمي.',
+      en: 'We provide professional photography and video production services, from creative shooting and video editing to visual effects and high-quality final production. We help your brand showcase its products and services attractively, enhance audience engagement, and boost digital impact.'
     }
   },
   {
@@ -88,8 +88,8 @@ export const services = [
       en: 'Digital & Strategic Consulting'
     },
     description: {
-      ar: 'استشارات استراتيجية متخصصة لمساعدتك على اتخاذ قرارات مدروسة وتحقيق أهدافك الرقمية',
-      en: 'Specialized strategic consulting to help you make informed decisions and achieve your digital goals'
+      ar: 'نقدم استشارات رقمية واستراتيجية لتطوير خطط تسويق مبتكرة، تحسين العمليات وقياس الأداء، لزيادة العائد على الاستثمار (ROI) وتحقيق نمو مستدام لعلامتك التجارية.',
+      en: 'We provide digital and strategic consulting to develop innovative marketing plans, optimize operations, and measure performance, increasing ROI and achieving sustainable growth for your brand.'
     }
   },
   {
@@ -101,8 +101,8 @@ export const services = [
       en: 'Mobile & App Development'
     },
     description: {
-      ar: 'تطوير تطبيقات موبايل احترافية لأنظمة iOS و Android لتعزيز تفاعل عملائك مع علامتك التجارية',
-      en: 'Professional mobile app development for iOS and Android platforms to enhance your customers\' interaction with your brand'
+      ar: 'نقدم خدمات تطوير تطبيقات الهواتف المحمولة لإنشاء تجارب رقمية مبتكرة وسلسة. من تصميم واجهة المستخدم (UI) وتجربة المستخدم (UX) إلى تطوير التطبيقات لأنظمة iOS و Android نساعد علامتك التجارية على الوصول لجمهور أوسع، تعزيز التفاعل وزيادة المبيعات عبر الحلول الرقمية المخصصة.',
+      en: 'We provide mobile app development services to create innovative and seamless digital experiences. From user interface (UI) and user experience (UX) design to developing apps for iOS and Android, we help your brand reach a wider audience, boost engagement, and increase sales through customized digital solutions.'
     }
   }
 ];

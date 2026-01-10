@@ -62,12 +62,10 @@ function Services() {
                   to={`/services/${service.slug}`}
                   className="bg-gray-900/50 border border-gray-800 rounded-xl p-6 hover:border-[#b9ff31] transition-all duration-300 h-full flex flex-col group"
                 >
-                  <div className="mb-4">
+                  <div className="mb-4 flex justify-center">
                     <IconComponent className="text-5xl text-[#b9ff31]" />
                   </div>
-                  <div className="flex items-center gap-2 mb-2">
-                    <span className="text-2xl font-bold text-[#b9ff31]">{service.order}</span>
-                  </div>
+
                   <h3 className="text-xl font-bold text-white mb-3 group-hover:text-[#b9ff31] transition-colors">
                     {service.title[currentLang]}
                   </h3>

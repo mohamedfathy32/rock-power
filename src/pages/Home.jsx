@@ -51,9 +51,9 @@ function Home() {
         <div className="absolute inset-0 bg-linear-to-br from-black via-black to-gray-900 opacity-50"></div>
         <div className="absolute top-0 right-0 w-96 h-96 bg-[#b9ff31]/10 rounded-full blur-3xl"></div>
         <div className="absolute bottom-0 left-0 w-96 h-96 bg-[#b9ff31]/5 rounded-full blur-3xl"></div>
-        
+
         <div className="container mx-auto px-4 py-20 relative z-10 w-full max-w-7xl">
-          <motion.div 
+          <motion.div
             className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center w-full"
             variants={containerVariants}
             initial="hidden"
@@ -61,23 +61,23 @@ function Home() {
           >
             <motion.div variants={itemVariants} className="space-y-6">
               {/* Badge */}
-             
+
 
               {/* Main Heading */}
-              <motion.h1 
+              <motion.h1
                 className="text-3xl md:text-4xl lg:text-5xl xl:text-6xl font-bold leading-tight"
                 variants={itemVariants}
               >
-                <motion.span 
+                <motion.span
                   className="text-[#b9ff31]  mb-3"
                   initial={{ opacity: 0, x: -30 }}
                   animate={{ opacity: 1, x: 0 }}
                   transition={{ delay: 0.5, duration: 0.6 }}
                   whileHover={{ scale: 1.02 }}
                 >
-                  {t('home.hero.boldIdeas')} ... 
+                  {t('home.hero.boldIdeas')} ...
                 </motion.span>
-                <motion.span 
+                <motion.span
                   className="text-white "
                   initial={{ opacity: 0, x: -30 }}
                   animate={{ opacity: 1, x: 0 }}
@@ -89,7 +89,7 @@ function Home() {
               </motion.h1>
 
               {/* Description */}
-              <motion.p 
+              <motion.p
                 className="text-gray-300 text-lg md:text-xl leading-relaxed max-w-2xl"
                 variants={itemVariants}
                 initial={{ opacity: 0, y: 20 }}
@@ -100,14 +100,14 @@ function Home() {
               </motion.p>
 
               {/* CTA Buttons */}
-              <motion.div 
+              <motion.div
                 className="flex flex-wrap gap-4 pt-4"
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ delay: 1.1, duration: 0.6 }}
               >
                 <motion.a
-                  href="#services"
+                  href="  services"
                   className="px-8 py-4 bg-[#b9ff31] text-black rounded-lg text-base md:text-lg font-semibold inline-block"
                   whileHover={{ scale: 1.05, boxShadow: '0 10px 30px rgba(185, 255, 49, 0.4)' }}
                   whileTap={{ scale: 0.95 }}
@@ -116,7 +116,7 @@ function Home() {
                   {i18n.language === 'ar' ? 'اكتشف خدماتنا' : 'Explore Services'}
                 </motion.a>
                 <motion.a
-                  href="#contact"
+                  href="contact"
                   className="px-8 py-4 border-2 border-[#b9ff31] text-[#b9ff31] rounded-lg text-base md:text-lg font-semibold inline-block"
                   whileHover={{ scale: 1.05, backgroundColor: '#b9ff31', color: '#000' }}
                   whileTap={{ scale: 0.95 }}
@@ -128,7 +128,7 @@ function Home() {
             </motion.div>
 
             {/* Image Section */}
-            <motion.div 
+            <motion.div
               variants={imageVariants}
               initial="hidden"
               animate="visible"
@@ -161,7 +161,7 @@ function Home() {
                     delay: 0.5
                   }}
                 />
-                
+
                 {/* Main Image */}
                 <motion.div
                   className="relative rounded-2xl overflow-hidden border-2 border-[#b9ff31]/30 shadow-2xl"
@@ -227,11 +227,9 @@ function Home() {
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
         >
-          <h2 className="text-2xl md:text-3xl font-bold text-[#b9ff31] mb-10">
-            {t('home.whyRockPower.title')}
-          </h2>
+
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
-            <motion.div 
+            <motion.div
               className="order-2 lg:order-1"
               initial={{ opacity: 0, x: -30 }}
               whileInView={{ opacity: 1, x: 0 }}
@@ -244,13 +242,16 @@ function Home() {
                 className="w-full h-auto rounded-lg object-cover"
               />
             </motion.div>
-            <motion.div 
+            <motion.div
               className="space-y-5 order-1 lg:order-2"
               initial={{ opacity: 0, x: 30 }}
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.6 }}
             >
+              <h2 className="text-3xl md:text-5xl font-bold text-[#b9ff31] mb-10">
+                {t('home.whyRockPower.title')}
+              </h2>
               {[
                 t('home.whyRockPower.benefits.specialized'),
                 t('home.whyRockPower.benefits.creative'),
@@ -265,10 +266,10 @@ function Home() {
                   viewport={{ once: true }}
                   transition={{ delay: index * 0.1, duration: 0.4 }}
                 >
-                  <svg className="w-5 h-5 text-[#b9ff31] flex-shrink-0 mt-1" fill="currentColor" viewBox="0 0 20 20">
+                  <svg className="w-5 h-5 text-[#b9ff31] shrink-0 mt-1" fill="currentColor" viewBox="0 0 20 20">
                     <path fillRule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clipRule="evenodd" />
                   </svg>
-                  <p className="text-white text-base md:text-lg">{benefit}</p>
+                  <p className="text-white text-base md:text-lg font-bold">{benefit}</p>
                 </motion.div>
               ))}
             </motion.div>
@@ -284,15 +285,16 @@ function Home() {
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
         >
-          <h2 className="text-2xl md:text-3xl font-bold text-[#b9ff31] mb-8">
-            {t('home.whoWeAre.title')}
-          </h2>
+
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
             <div>
-              <p className="text-white text-base md:text-lg leading-relaxed mb-10">
+              <h2 className="text-3xl md:text-5xl font-bold text-[#b9ff31] mb-8">
+                {t('home.whoWeAre.title')}
+              </h2>
+              <p className="text-white text-base md:text-lg leading-relaxed mb-10 font-bold">
                 {t('home.whoWeAre.description')}
               </p>
-              <div className="grid grid-cols-1 sm:grid-cols-3 gap-6">
+              <div className="grid grid-cols-3 gap-6">
                 {[
                   { value: '+06', label: t('home.whoWeAre.stats.experience') },
                   { value: '+120', label: t('home.whoWeAre.stats.clients') },
@@ -310,7 +312,7 @@ function Home() {
                     <div className="text-4xl md:text-5xl font-bold text-[#b9ff31] mb-2">
                       {stat.value}
                     </div>
-                    <p className="text-white text-sm md:text-base">{stat.label}</p>
+                    <p className="text-white text-sm md:text-base font-medium md:font-bold">{stat.label}</p>
                   </motion.div>
                 ))}
               </div>
@@ -383,12 +385,30 @@ function Home() {
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
         >
-          <h2 className="text-2xl md:text-3xl font-bold text-[#b9ff31] mb-10">
-            {t('home.ourServices.title')}
-          </h2>
-          <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
-            <div className="space-y-3">
-              <ul className="space-y-3 text-white">
+
+          <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 items-center">
+            {/* Left Image */}
+            <motion.div
+              className="hidden lg:flex justify-center order-1 lg:order-1"
+              initial={{ opacity: 0, x: -30 }}
+              whileInView={{ opacity: 1, x: 0 }}
+              viewport={{ once: true }}
+              transition={{ delay: 0.2, duration: 0.6 }}
+              whileHover={{ scale: 1.02 }}
+            >
+              <img
+                src="https://images.unsplash.com/photo-1556740758-90de374c12ad?w=400&h=300&fit=crop"
+                alt="Services"
+                className="w-full h-auto rounded-lg object-cover max-w-sm"
+              />
+            </motion.div>
+
+            {/* Services List - Center */}
+            <div className="space-y-3 order-2 lg:order-2">
+              <h2 className="text-3xl md:text-5xl font-bold text-[#b9ff31] mb-10 text-center">
+                {t('home.ourServices.title')}
+              </h2>
+              <ul className="space-y-3 text-white text-center">
                 {[
                   t('home.ourServices.services.marketing'),
                   t('home.ourServices.services.ecommerce'),
@@ -399,43 +419,31 @@ function Home() {
                 ].map((service, index) => (
                   <motion.li
                     key={index}
-                    className="flex items-start gap-3"
+                    className="flex items-center gap-3 justify-center"
                     initial={{ opacity: 0, x: -20 }}
                     whileInView={{ opacity: 1, x: 0 }}
                     viewport={{ once: true }}
                     transition={{ delay: index * 0.1, duration: 0.4 }}
                   >
                     <span className="text-[#b9ff31] mt-1">•</span>
-                    <span className="text-base">{service}</span>
+                    <span className="text-2xl font-bold">{service}</span>
                   </motion.li>
                 ))}
               </ul>
             </div>
+
+            {/* Right Image */}
             <motion.div
-              className="flex justify-center"
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ delay: 0.2, duration: 0.6 }}
-              whileHover={{ scale: 1.02 }}
-            >
-              <img
-                src="https://images.unsplash.com/photo-1556740758-90de374c12ad?w=400&h=300&fit=crop"
-                alt="Crunch Time"
-                className="w-full h-auto rounded-lg object-cover max-w-sm"
-              />
-            </motion.div>
-            <motion.div
-              className="flex justify-center"
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
+              className="hidden lg:flex justify-center order-3 lg:order-3"
+              initial={{ opacity: 0, x: 30 }}
+              whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true }}
               transition={{ delay: 0.3, duration: 0.6 }}
               whileHover={{ scale: 1.02 }}
             >
               <img
                 src="https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=400&h=300&fit=crop"
-                alt="Snack Way"
+                alt="Services"
                 className="w-full h-auto rounded-lg object-cover max-w-sm"
               />
             </motion.div>
@@ -446,23 +454,37 @@ function Home() {
       {/* Client Logos Section */}
       <section className="container mx-auto px-4 py-12 md:py-20 border-t border-[#b9ff31]/30 w-full max-w-7xl overflow-x-hidden">
         <motion.div
-          className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-6 items-center justify-items-center"
+          className="grid grid-cols-3 md:grid-cols-4 lg:grid-cols-6 xl:grid-cols-8 gap-6 items-center justify-items-center"
           initial={{ opacity: 0 }}
           whileInView={{ opacity: 1 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
         >
-          {['CODE OF FORCE', 'LADICS', 'طلباتكم', 'olga store', 'attention', 'Snack Way'].map((logo, index) => (
+          {[
+            "https://res.cloudinary.com/doryabvem/image/upload/v1768002709/profile-pdf-01-10-2026_01_33_AM_aaktbq.png",
+            "https://res.cloudinary.com/doryabvem/image/upload/v1768002705/profile-pdf-01-10-2026_01_33_AM_1_j0ynvt.png",
+            'https://res.cloudinary.com/doryabvem/image/upload/v1768002705/profile-pdf-01-10-2026_01_34_AM_1_ilnd0x.png',
+            'https://res.cloudinary.com/doryabvem/image/upload/v1768002705/profile-pdf-01-10-2026_01_34_AM_eha7og.png',
+            'https://res.cloudinary.com/doryabvem/image/upload/v1768002704/profile-pdf-01-10-2026_01_35_AM_ofsj8a.png',
+            'https://res.cloudinary.com/doryabvem/image/upload/v1768002704/profile-pdf-01-10-2026_01_35_AM_1_ogxn5x.png',
+            'https://res.cloudinary.com/doryabvem/image/upload/v1768002703/profile-pdf-01-10-2026_01_36_AM_vc9cps.png',
+            'https://res.cloudinary.com/doryabvem/image/upload/v1768002703/profile-pdf-01-10-2026_01_36_AM_1_bkglfp.png'
+          ].map((logoUrl, index) => (
             <motion.div
               key={index}
-              className="bg-gray-900/50 border border-gray-800 rounded-lg p-6 w-full h-20 flex items-center justify-center backdrop-blur-sm"
+              className="bg-gray-900/50 border border-gray-800 rounded-lg p-4 w-full h-24 flex items-center justify-center backdrop-blur-sm overflow-hidden"
               initial={{ opacity: 0, scale: 0.8 }}
               whileInView={{ opacity: 1, scale: 1 }}
               viewport={{ once: true }}
               transition={{ delay: index * 0.1, duration: 0.4 }}
               whileHover={{ scale: 1.05, borderColor: '#b9ff31' }}
             >
-              <span className="text-gray-300 text-xs text-center font-medium">{logo}</span>
+              <img
+                src={logoUrl}
+                alt={`Client Logo ${index + 1}`}
+                className="max-w-full max-h-full object-contain w-full h-full"
+                loading="lazy"
+              />
             </motion.div>
           ))}
         </motion.div>
